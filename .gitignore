@@ -1,0 +1,8 @@
+# Игнорируем огромный датасет
+data/steam_games.csv
+
+# Игнорируем кэш Python
+__pycache__/
+*.pyc
+.pytest_cache/
+.vscode/
